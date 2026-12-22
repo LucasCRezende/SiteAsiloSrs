@@ -10,8 +10,8 @@ export function Hero() {
       {/* Background */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/hero.jpg"
-          alt="Idosos sendo cuidados com carinho em ambiente acolhedor"
+          src="/images/capa-jardim.jpg"
+          alt="Jardim do asilo, com palmeiras, caminho de pedra, bancos e a casa ao fundo"
           fill
           priority
           sizes="100vw"

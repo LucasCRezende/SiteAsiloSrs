@@ -10,4 +10,7 @@ export type Doador = {
 
 export const empresas: Doador[] = []
 
-export const pessoas: Doador[] = []
+export const pessoas: Doador[] = [
+  { nome: "José Carlos Batista", descricao: "Reforma do quarto e da sala de TV da ala feminina" },
+  { nome: "Gabriel Moreira", descricao: "Reforma do quarto e da sala de TV da ala feminina" },
+]
