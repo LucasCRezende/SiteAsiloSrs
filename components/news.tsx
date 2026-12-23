@@ -15,21 +15,21 @@ const posts: { date: string; category: string; title: string; excerpt: string; h
     category: "Evento",
     title: "Festa de Carnaval anima residentes e famílias",
     excerpt:
-      "Nossa tradicional festa de Carnaval reuniu residentes, familiares e voluntarios em uma tarde repleta de musica, dancas e muita alegria.",
+      "Nossa tradicional festa de Carnaval reuniu residentes, familiares e voluntários em uma tarde repleta de música, danças e muita alegria.",
   },
   {
     date: "02 Fev 2026",
     category: "Campanha",
-    title: "Campanha do Agasalho 2026 ja começou",
+    title: "Campanha do Agasalho 2026 já começou",
     excerpt:
       "Estamos arrecadando cobertores, roupas de inverno e itens de aquecimento para garantir o conforto dos nossos idosos nos meses mais frios.",
   },
   {
     date: "20 Jan 2026",
-    category: "Acao Social",
+    category: "Ação Social",
     title: "Parceria com universidade traz alunos voluntários",
     excerpt:
-      "Firmamos parceria com a universidade local para receber alunos de enfermagem, fisioterapia e psicologia em estagio solidario.",
+      "Firmamos parceria com a universidade local para receber alunos de enfermagem, fisioterapia e psicologia em estágio solidário.",
   },
 ]
 
@@ -40,19 +40,12 @@ export function News() {
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-14">
           <div>
             <span className="text-sm font-medium tracking-wider uppercase text-primary">
-              Noticias
+              Notícias
             </span>
             <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground leading-tight text-balance">
               Fique por dentro
             </h2>
           </div>
-          <Link
-            href="#"
-            className="inline-flex items-center text-sm font-medium text-primary hover:underline"
-          >
-            Ver todas as noticias
-            <ArrowRight className="ml-1 h-4 w-4" />
-          </Link>
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -77,13 +70,15 @@ export function News() {
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   {post.excerpt}
                 </p>
-                <Link
-                  href={post.href ?? "#"}
-                  className="inline-flex items-center mt-4 text-sm font-medium text-primary hover:underline"
-                >
-                  Leia mais
-                  <ArrowRight className="ml-1 h-3 w-3" />
-                </Link>
+                {post.href && (
+                  <Link
+                    href={post.href}
+                    className="inline-flex items-center mt-4 text-sm font-medium text-primary hover:underline"
+                  >
+                    Leia mais
+                    <ArrowRight className="ml-1 h-3 w-3" />
+                  </Link>
+                )}
               </div>
             </article>
           ))}

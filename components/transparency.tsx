@@ -12,7 +12,7 @@ const items = [
     icon: Handshake,
     title: "Parcerias",
     description:
-      "Trabalhamos em conjunto com orgaos públicos, empresas e organizações sociais para ampliar nosso impacto e alcance.",
+      "Trabalhamos em conjunto com órgãos públicos, empresas e organizações sociais para ampliar nosso impacto e alcance.",
     badge: "15+ Parceiros",
   },
   {
@@ -53,7 +53,7 @@ export function Transparency() {
             Compromisso com a confiança
           </h2>
           <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
-            Acreditamos que a transparência e a base da confianca. Por isso,
+            Acreditamos que a transparência é a base da confiança. Por isso,
             mantemos todos os nossos processos abertos e acessíveis.
           </p>
         </div>

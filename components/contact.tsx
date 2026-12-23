@@ -9,7 +9,7 @@ import { useState } from "react"
 const contactInfo = [
   {
     icon: MapPin,
-    label: "Endereco",
+    label: "Endereço",
     value: "Rua Monsenhor Calazans, 120 - Vila Operária, Santa Rita do Sapucaí - MG",
   },
   {
@@ -25,7 +25,7 @@ const contactInfo = [
   {
     icon: Clock,
     label: "Horário de Visitas",
-    value: "Terça, Quinta, Sádado e Domingo das 15h as 16h (Com no máximo 03 visitantes)",
+    value: "Terça, quinta, sábado e domingo, das 15h às 16h (no máximo 3 visitantes)",
   },
 ]
 
@@ -47,7 +47,7 @@ export function Contact() {
 *Novo contato pelo site*
 
 *Nome:* ${name}
-*Email:* ${email}
+*E-mail:* ${email}
 *Telefone:* ${phone}
 *Assunto:* ${subject}
 
@@ -55,7 +55,7 @@ export function Contact() {
 ${message}
     `
 
-    const numero = "553588622202" // 🔴 ALTERE PARA SEU NÚMERO
+    const numero = "553588622202"
 
     const url = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`
 

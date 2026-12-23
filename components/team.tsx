@@ -3,7 +3,7 @@ import { Stethoscope, HeartHandshake, UserCheck, Activity, Apple, Brain, Users }
 const team = [
   {
     icon: Stethoscope,
-    role: "Enfermeiros e Medicos",
+    role: "Enfermeiros e Médicos",
     description:
       "Equipe de enfermagem qualificada, presente 24 horas por dia para garantir os melhores cuidados.",
   },
@@ -11,7 +11,7 @@ const team = [
     icon: HeartHandshake,
     role: "Cuidadores",
     description:
-      "Profissionais dedicados ao acompanhamento diário, com carinho e atencao individualizada.",
+      "Profissionais dedicados ao acompanhamento diário, com carinho e atenção individualizada.",
   },
   {
   icon: Apple,
@@ -29,13 +29,13 @@ const team = [
     icon: UserCheck,
     role: "Assistente Social",
     description:
-      "Suporte social e emocional para residentes e familias, mediando necessidades e direitos.",
+      "Suporte social e emocional para residentes e famílias, mediando necessidades e direitos.",
   },
   {
     icon: Activity,
     role: "Fisioterapeutas",
     description:
-      "Especialistas em reabilitação e manutenção da mobilidade, promovendo independencia funcional.",
+      "Especialistas em reabilitação e manutenção da mobilidade, promovendo independência funcional.",
   },
   {
     icon: Users,
@@ -71,7 +71,6 @@ export function Team() {
               <div className="flex items-center justify-center w-14 h-14 bg-primary/10 rounded-full mx-auto mb-4 group-hover:bg-primary transition-colors">
                 <member.icon className="h-7 w-7 text-primary group-hover:text-primary-foreground transition-colors" />
               </div>
-              <p className="text-2xl font-bold text-primary mb-1">{member.count}</p>
               <h3 className="text-lg font-bold text-foreground mb-2">{member.role}</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 {member.description}

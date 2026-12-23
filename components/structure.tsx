@@ -7,18 +7,18 @@ import { X } from "lucide-react"
 const photos = [
   {
     src: "/images/structure-1.jpg",
-    alt: "Lugar onde os idosos tem atendimento fisioterapico",
+    alt: "Lugar onde os idosos têm atendimento fisioterápico",
     label: "Fisioterapia",
   },
   {
     src: "/images/structure-2.jpg",
-    alt: "Área externa com poutronas ao ar livre",
+    alt: "Área externa com poltronas ao ar livre",
     label: "Área Externa",
   },
   {
     src: "/images/sala-reformada.jpg",
     alt: "Sala de descanso reformada, com piso novo e poltronas",
-    label: "Refeitório e sala de descanso",
+    label: "Sala de descanso",
   },
   {
     src: "/images/structure-4.jpg",
@@ -32,7 +32,7 @@ const photos = [
   },
     {
     src: "/images/structure-6.jpg",
-    alt: "Corredor que da acesso ao Asilo",
+    alt: "Corredor que dá acesso ao asilo",
     label: "Hall de entrada",
   },
 ]
@@ -77,7 +77,7 @@ export function Structure() {
             Nossa Estrutura
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground leading-tight text-balance">
-            Espaços pensados para o conforto e bem-estar
+            Espaços pensados para o conforto e o bem-estar
           </h2>
           <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
             Cada ambiente foi planejado com carinho para proporcionar segurança,

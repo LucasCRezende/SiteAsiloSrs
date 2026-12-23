@@ -19,7 +19,7 @@ const services = [
     icon: Stethoscope,
     title: "Enfermagem 24h",
     description:
-      "Equipe de enfermagem presente dia e noite, garantindo cuidados continuos e atenciosos.",
+      "Equipe de enfermagem presente dia e noite, garantindo cuidados contínuos e atenciosos.",
   },
   {
     icon: UtensilsCrossed,
@@ -31,25 +31,25 @@ const services = [
     icon: Activity,
     title: "Fisioterapia",
     description:
-      "Sessões de fisioterapia para manutenção da mobilidade, forca e independência funcional.",
+      "Sessões de fisioterapia para manutenção da mobilidade, força e independência funcional.",
   },
   {
     icon: Gamepad2,
     title: "Atividades Recreativas",
     description:
-      "Programação diária com jogos, musica, artesanato e atividades de socialização.",
+      "Programação diária com jogos, música, artesanato e atividades de socialização.",
   },
   {
     icon: Brain,
     title: "Atendimento Psicológico",
     description:
-      "Apoio emocional especializado para residentes e suas familias, com escuta ativa e acolhimento.",
+      "Apoio emocional especializado para residentes e suas famílias, com escuta ativa e acolhimento.",
   },
   {
     icon: HeartPulse,
     title: "Acompanhamento Médico",
     description:
-      "Consultas regulares e monitoramento de saude com medicos e especialistas.",
+      "Consultas regulares e monitoramento de saúde com médicos e especialistas.",
   },
 ]
 
@@ -66,7 +66,7 @@ export function Services() {
           </h2>
           <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
             Oferecemos uma gama completa de serviços para garantir o bem-estar
-            fisico, emocional e social dos nossos residentes.
+            físico, emocional e social dos nossos residentes.
           </p>
         </div>
 

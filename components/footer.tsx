@@ -2,16 +2,17 @@ import Link from "next/link"
 import { Heart, Facebook, Instagram, Youtube } from "lucide-react"
 
 const quickLinks = [
-  { label: "Sobre Nos", href: "#sobre" },
-  { label: "Serviços", href: "#serviços" },
+  { label: "Sobre Nós", href: "#sobre" },
+  { label: "Serviços", href: "#servicos" },
   { label: "Estrutura", href: "#estrutura" },
   { label: "Equipe", href: "#equipe" },
   { label: "Depoimentos", href: "#depoimentos" },
-  { label: "Transparência", href: "#transparência" },
-  { label: "Notícias", href: "#notícias" },
+  { label: "Transparência", href: "#transparencia" },
+  { label: "Notícias", href: "#noticias" },
   { label: "Contato", href: "#contato" },
 ]
 
+// Preencha o href com o endereço da rede social para o ícone aparecer no rodapé.
 const socialLinks = [
   { icon: Facebook, href: "#", label: "Facebook" },
   { icon: Instagram, href: "#", label: "Instagram" },
@@ -32,10 +33,10 @@ export function Footer() {
             </Link>
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
               Cuidado, amor e dignidade na melhor idade. Uma instituição dedicada
-              ao bem-estar e a qualidade de vida dos idosos.
+              ao bem-estar e à qualidade de vida dos idosos.
             </p>
             <div className="flex gap-3 mt-6">
-              {socialLinks.map((social) => (
+              {socialLinks.filter((social) => social.href !== "#").map((social) => (
                 <Link
                   key={social.label}
                   href={social.href}
@@ -49,7 +50,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-bold text-primary-foreground mb-4">Links Rapidos</h3>
+            <h3 className="font-bold text-primary-foreground mb-4">Links Rápidos</h3>
             <ul className="flex flex-col gap-2.5">
               {quickLinks.slice(0, 4).map((link) => (
                 <li key={link.href}>
@@ -98,7 +99,7 @@ export function Footer() {
             {`\u00A9 ${new Date().getFullYear()} Sociedade de Assistência aos Pobres. Todos os direitos reservados.`}
           </p>
           <p className="text-xs text-primary-foreground/50">
-            CNPJ: 00.000.000/0001-00
+            CNPJ: 24.492.290/0001-04
           </p>
         </div>
       </div>

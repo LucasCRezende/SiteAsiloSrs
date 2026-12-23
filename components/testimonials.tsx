@@ -7,27 +7,27 @@ const testimonials = [
   {
     name: "Maria Helena",
     role: "Familiar",
-    text: "Minha mãe esta no Sociedade de Assistência aos Pobres há 3 anos e posso dizer que foi a melhor decisão que tomamos. A equipe trata ela com muito carinho e respeito. Fico tranquila sabendo que ela esta bem cuidada.",
+    text: "Minha mãe está na Sociedade de Assistência aos Pobres há 3 anos e posso dizer que foi a melhor decisão que tomamos. A equipe trata ela com muito carinho e respeito. Fico tranquila sabendo que ela está bem cuidada.",
   },
   {
     name: "Seu João",
     role: "Residente",
-    text: "Aqui eu encontrei uma nova família. As atividades do dia a dia me mantem ativo e feliz. Os cuidadores sao maravilhosos e sempre estao dispostos a ajudar com um sorriso no rosto.",
+    text: "Aqui eu encontrei uma nova família. As atividades do dia a dia me mantêm ativo e feliz. Os cuidadores são maravilhosos e sempre estão dispostos a ajudar com um sorriso no rosto.",
   },
   {
     name: "Ana Paula",
     role: "Voluntária",
-    text: "Ser voluntária no Sociedade de Assistência aos Pobres mudou minha vida. Ver o sorriso dos idosos quando chegamos e algo que nao tem preco. A instituição faz um trabalho incrivel e merece todo apoio.",
+    text: "Ser voluntária na Sociedade de Assistência aos Pobres mudou minha vida. Ver o sorriso dos idosos quando chegamos é algo que não tem preço. A instituição faz um trabalho incrível e merece todo o apoio.",
   },
   {
     name: "Carlos Eduardo",
     role: "Familiar",
-    text: "A transparência e o profissionalismo da equipe nos deram a confianca que precisavamos. Meu pai recebe cuidados excepcionais e participamos ativamente do dia a dia dele.",
+    text: "A transparência e o profissionalismo da equipe nos deram a confiança de que precisávamos. Meu pai recebe cuidados excepcionais e participamos ativamente do dia a dia dele.",
   },
   {
     name: "Dona Francisca",
     role: "Residente",
-    text: "Nunca pensei que seria tão feliz morando aqui. Fiz amizades, aprendi coisas novas e me sinto acolhida todos os dias. E como ter uma familia grande e carinhosa.",
+    text: "Nunca pensei que seria tão feliz morando aqui. Fiz amizades, aprendi coisas novas e me sinto acolhida todos os dias. É como ter uma família grande e carinhosa.",
   },
 ]
 
@@ -94,7 +94,7 @@ export function Testimonials() {
             <button
               onClick={next}
               className="p-2 rounded-full border border-border hover:bg-secondary transition-colors"
-              aria-label="Proximo depoimento"
+              aria-label="Próximo depoimento"
             >
               <ChevronRight className="h-5 w-5 text-foreground" />
             </button>
