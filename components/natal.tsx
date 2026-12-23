@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { useState } from "react"
-import { Gift, X } from "lucide-react"
+import { Gift, Heart, X } from "lucide-react"
 
 const photos = [
   { src: "/images/natal/natal-1.jpg", alt: "Papai Noel entrega um presente a um morador de chapéu e camisa azul" },
@@ -36,8 +36,9 @@ export function Natal() {
             Todos os nossos idosos foram apadrinhados!
           </h2>
           <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
-            Deixamos as cartinhas na portaria, e cada idoso ganhou um padrinho ou uma madrinha.
-            O Papai Noel veio entregar os presentes. Muito obrigado a todos que participaram!
+            Deixamos na portaria as cartinhas dos nossos idosos e, para cada uma, apareceu alguém
+            de coração aberto. Ninguém ficou sem padrinho ou madrinha. Quando o Papai Noel chegou,
+            vieram os presentes, os abraços e os sorrisos que você vê aqui.
           </p>
         </div>
 
@@ -78,14 +79,22 @@ export function Natal() {
           ))}
         </div>
 
-        <div className="mt-14 rounded-3xl bg-primary px-6 py-10 sm:px-10 text-center text-primary-foreground">
-          <h3 className="text-2xl sm:text-3xl font-bold text-balance">
-            Feliz Natal e um feliz Ano Novo a todos!
+        <div className="mt-14 lg:mt-20 rounded-3xl bg-primary px-6 py-12 sm:px-12 sm:py-16 text-center text-primary-foreground shadow-lg">
+          <Heart className="mx-auto h-8 w-8" fill="currentColor" />
+          <h3 className="mt-5 text-3xl sm:text-4xl font-bold leading-tight text-balance">
+            Feliz Natal e um feliz Ano Novo!
           </h3>
-          <p className="mt-3 mx-auto max-w-2xl text-lg leading-relaxed">
-            São os votos da Sociedade de Assistência aos Pobres às famílias, aos padrinhos e
-            madrinhas, aos doadores, aos voluntários e a toda a nossa equipe.
-          </p>
+          <div className="mt-6 mx-auto max-w-2xl space-y-4 text-lg leading-relaxed">
+            <p>
+              Quem escolheu uma cartinha fez um idoso se sentir lembrado. A cada padrinho, madrinha,
+              doador, voluntário e profissional da nossa equipe, o nosso muito obrigado.
+            </p>
+            <p>
+              Que o Natal da sua família tenha a mesma alegria que vimos por aqui, e que 2027 chegue
+              com saúde, paz e boas companhias.
+            </p>
+          </div>
+          <p className="mt-8 font-serif text-xl font-bold">Sociedade de Assistência aos Pobres</p>
         </div>
       </div>
 
