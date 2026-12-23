@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react"
 
 export function Hero() {
   return (
-    <section className="relative min-h-[75vh] sm:min-h-[85vh] lg:min-h-[90vh] flex items-center pt-24 lg:pt-0 overflow-hidden">
+    <section className="relative min-h-[75vh] sm:min-h-[85vh] lg:min-h-[90vh] flex items-center pt-24 lg:pt-20 overflow-hidden">
       
       {/* Background */}
       <div className="absolute inset-0 z-0">
@@ -31,14 +31,14 @@ export function Hero() {
         
         <div className="max-w-2xl">
           
-          {/* Destaque ganhadora */}
+          {/* Destaque de Natal */}
           <Link
-            href="#ganhadora"
+            href="#natal"
             className="group mb-6 flex w-fit flex-wrap items-center gap-x-2 gap-y-1 rounded-2xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-lg hover:bg-primary/90 transition-colors"
           >
-            <span>Rifa da Montana: Sabrina (Pilates) foi a ganhadora!</span>
+            <span>Feliz Natal e feliz Ano Novo!</span>
             <span className="inline-flex items-center underline underline-offset-4">
-              Veja a foto
+              Veja a entrega dos presentes
               <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
             </span>
           </Link>

@@ -3,12 +3,12 @@ import Link from "next/link"
 
 const posts: { date: string; category: string; title: string; excerpt: string; href?: string }[] = [
   {
-    date: "07 Nov 2026",
-    category: "Resultado",
-    title: "Sabrina (Pilates) ganha a Chevrolet Montana da Rifa Solidária",
+    date: "Dez 2026",
+    category: "Natal",
+    title: "Todos os idosos foram apadrinhados neste Natal",
     excerpt:
-      "O número 2677 foi o sorteado na Rifa Solidária do Asilo. A Montana já foi entregue à ganhadora, Sabrina Aparecida dos Santos. Obrigado a todos que participaram da rifa e do Leilão Beneficente.",
-    href: "#ganhadora",
+      "As cartinhas ficaram na portaria e todos os idosos ganharam presente, entregue pelo Papai Noel. Obrigado a cada padrinho e madrinha!",
+    href: "#natal",
   },
   {
     date: "15 Fev 2026",

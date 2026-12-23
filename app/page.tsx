@@ -1,7 +1,7 @@
 import { Navbar } from "@/components/navbar"
 import { Hero } from "@/components/hero"
-import { Ganhadora } from "@/components/ganhadora"
 import { Doadores } from "@/components/doadores"
+import { Natal } from "@/components/natal"
 import { About } from "@/components/about"
 import { Services } from "@/components/services"
 import { Structure } from "@/components/structure"
@@ -20,7 +20,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <Ganhadora />
+        <Natal />
         <About />
         <Services />
         <Structure />
