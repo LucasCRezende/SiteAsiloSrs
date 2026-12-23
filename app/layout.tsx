@@ -16,6 +16,7 @@ const _inter = Inter({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://asilosrs.com.br'),
   title: 'Sociedade de Assistência aos Pobres - Cuidado, Amor e Dignidade na Melhor Idade',
   description:
     'Instituição de Longa Permanência para Idosos dedicada a oferecer acolhimento, respeito e qualidade de vida. Conheça nossa estrutura, equipe e como você pode ajudar.',
@@ -45,6 +46,25 @@ export const metadata: Metadata = {
       },
     ],
     apple: '/apple-icon.png',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'pt_BR',
+    url: '/',
+    siteName: 'Sociedade de Assistência aos Pobres',
+    title: 'Sociedade de Assistência aos Pobres',
+    description: 'Asilo em Santa Rita do Sapucaí - MG. Conheça nossa casa e veja como ajudar.',
+    images: [
+      {
+        url: '/compartilhar.png',
+        width: 1200,
+        height: 630,
+        alt: 'Logo do Asilo, Sociedade de Assistência aos Pobres',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
   },
 }
 
