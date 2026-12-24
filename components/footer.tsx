@@ -94,7 +94,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-primary-foreground/10">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mx-auto max-w-7xl px-4 sm:pl-6 sm:pr-24 lg:pl-8 pt-6 pb-24 sm:pb-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-primary-foreground/50">
             {`\u00A9 ${new Date().getFullYear()} Sociedade de Assistência aos Pobres. Todos os direitos reservados.`}
           </p>
