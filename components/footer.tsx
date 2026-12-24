@@ -86,7 +86,8 @@ export function Footer() {
             <div className="flex flex-col gap-2.5 text-sm text-primary-foreground/70">
               <p>Rua Monsenhor Calazans, 120</p>
               <p>Vila Operária, Santa Rita do Sapucaí - MG</p>
-              <p>(35) 3471-1112</p>
+              <p>Telefone: (35) 3471-1112</p>
+              <p>WhatsApp: (35) 8862-2202</p>
               <p>asilosrs@yahoo.com.br</p>
             </div>
           </div>

@@ -6,12 +6,12 @@ import { X } from "lucide-react"
 
 const photos = [
   {
-    src: "/images/structure-1.jpg",
+    src: "/images/structure-1.webp",
     alt: "Lugar onde os idosos têm atendimento fisioterápico",
     label: "Fisioterapia",
   },
   {
-    src: "/images/structure-2.jpg",
+    src: "/images/structure-2.webp",
     alt: "Área externa com poltronas ao ar livre",
     label: "Área Externa",
   },
@@ -21,17 +21,17 @@ const photos = [
     label: "Sala de descanso",
   },
   {
-    src: "/images/structure-4.jpg",
+    src: "/images/structure-4.webp",
     alt: "Refeitório amplo e limpo",
     label: "Refeitório",
   },
   {
-    src: "/images/structure-5.jpg",
+    src: "/images/structure-5.webp",
     alt: "Espaço ambulatorial acolhedor e funcional",
     label: "Ambulatório",
   },
     {
-    src: "/images/structure-6.jpg",
+    src: "/images/structure-6.webp",
     alt: "Corredor que dá acesso ao asilo",
     label: "Hall de entrada",
   },
@@ -39,7 +39,7 @@ const photos = [
 
 const renovation = [
   {
-    src: "/images/structure-3.jpg",
+    src: "/images/structure-3.webp",
     alt: "Sala dos idosos antes da reforma, com as paredes e o piso antigos",
     label: "Antes",
     text: "A sala como era, com o piso e as paredes antigos.",

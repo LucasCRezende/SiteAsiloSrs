@@ -10,7 +10,7 @@ export function Hero() {
       {/* Background */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/capa-jardim.jpg"
+          src="/images/capa-jardim.webp"
           alt="Jardim do asilo, com palmeiras, caminho de pedra, bancos e a casa ao fundo"
           fill
           priority

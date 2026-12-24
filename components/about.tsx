@@ -32,8 +32,8 @@ export function About() {
           <div className="relative h-full">
             <div className="relative overflow-hidden rounded-2xl h-full">
               <Image
-                src="/images/about.jpg"
-                alt="Idosos em atividades recreativas"
+                src="/images/about.webp"
+                alt="Fachada do asilo, com escadaria e varanda"
                 width={600}
                 height={450}
                 className="object-cover w-full h-full"
@@ -84,8 +84,8 @@ export function About() {
               Hoje, seguimos honrando essa trajetória de solidariedade e amor ao próximo.
             </p>
 
-            {/* SELO + HISTÓRIA (igual estilo 70+) */}
-            <div className="absolute -bottom-6 right-0 bg-primary text-primary-foreground px-6 py-4 rounded-xl shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+            {/* SELO + HISTÓRIA */}
+            <div className="mt-8 w-fit lg:ml-auto bg-primary text-primary-foreground px-6 py-4 rounded-xl shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
               <a
                 href="https://emporiodenoticias.blogspot.com/2012/06/como-surgiu-sociedade-de-assistencia.html"
                 target="_blank"

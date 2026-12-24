@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import { Lora, Inter } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 const _lora = Lora({
@@ -69,7 +68,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#2D6A4F',
+  themeColor: '#C94C4C',
   width: 'device-width',
   initialScale: 1,
 }
@@ -83,7 +82,6 @@ export default function RootLayout({
     <html lang="pt-BR" className={`${_lora.variable} ${_inter.variable}`}>
       <body className="font-sans antialiased">
         {children}
-        <Analytics />
       </body>
     </html>
   )

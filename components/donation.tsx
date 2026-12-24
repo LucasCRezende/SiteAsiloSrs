@@ -20,7 +20,9 @@ const donationOptions = [
   {
     icon: Heart,
     title: "Mensal Recorrente",
-    description: "Contribua mensalmente e ajude a manter nosso trabalho de forma contínua.",
+    description: "Quer contribuir todo mês? Fale com a gente pelo WhatsApp para combinar a sua doação.",
+    href: "https://wa.me/553588622202?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20uma%20doa%C3%A7%C3%A3o%20mensal%20ao%20asilo.",
+    linkLabel: "Combinar pelo WhatsApp",
   },
   {
     icon: Apple,
@@ -115,6 +117,16 @@ export function Donation() {
                   <p className="text-primary-foreground/80 text-sm leading-relaxed">
                     {option.description}
                   </p>
+                  {option.href && (
+                    <a
+                      href={option.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-block text-sm font-semibold text-primary-foreground underline underline-offset-4"
+                    >
+                      {option.linkLabel}
+                    </a>
+                  )}
                 </div>
               </div>
             ))}

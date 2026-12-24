@@ -1,6 +1,6 @@
 "use client"
 
-import { MapPin, Phone, Mail, Clock, CheckCircle2 } from "lucide-react"
+import { MapPin, MessageCircle, Phone, Mail, Clock, CheckCircle2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -13,9 +13,14 @@ const contactInfo = [
     value: "Rua Monsenhor Calazans, 120 - Vila Operária, Santa Rita do Sapucaí - MG",
   },
   {
-    icon: Phone,
-    label: "Telefone / WhatsApp",
+    icon: MessageCircle,
+    label: "WhatsApp",
     value: "(35) 8862-2202",
+  },
+  {
+    icon: Phone,
+    label: "Telefone",
+    value: "(35) 3471-1112",
   },
   {
     icon: Mail,
@@ -87,7 +92,7 @@ ${message}
             <div className="flex flex-col gap-6">
               {contactInfo.map((info) => (
                 <div key={info.label} className="flex items-start gap-4">
-                  <div className="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-xl">
+                  <div className="w-12 h-12 shrink-0 flex items-center justify-center bg-primary/10 rounded-xl">
                     <info.icon className="h-5 w-5 text-primary" />
                   </div>
                   <div>
