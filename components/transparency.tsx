@@ -5,8 +5,8 @@ const items = [
     icon: FileText,
     title: "Relatórios Financeiros",
     description:
-      "Publicamos anualmente nossos relatórios financeiros detalhados, garantindo total transparência sobre a utilização dos recursos.",
-    badge: "Atualizado 2025",
+      "Os relatórios financeiros serão publicados aqui assim que estiverem disponíveis. Se tiver dúvidas sobre o uso dos recursos, fale com a gente.",
+    badge: "Em breve",
   },
   {
     icon: Handshake,

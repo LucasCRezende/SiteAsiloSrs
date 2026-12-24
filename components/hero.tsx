@@ -87,7 +87,7 @@ export function Hero() {
           <div className="mt-10 sm:mt-12 flex flex-wrap items-center gap-6 sm:gap-8">
             
             <div>
-              <p className="text-2xl sm:text-3xl font-bold text-primary-foreground">70+</p>
+              <p className="text-2xl sm:text-3xl font-bold text-primary-foreground">80+</p>
               <p className="text-xs sm:text-sm text-primary-foreground/70">Anos de cuidado</p>
             </div>
 

@@ -40,9 +40,9 @@ export function About() {
               />
             </div>
 
-            {/* Selo 70+ */}
+            {/* Selo 80+ */}
             <div className="absolute -bottom-6 -right-4 lg:-right-8 bg-primary text-primary-foreground px-6 py-4 rounded-xl shadow-lg">
-              <p className="text-3xl font-bold">70+</p>
+              <p className="text-3xl font-bold">80+</p>
               <p className="text-sm opacity-90">Anos de história</p>
             </div>
           </div>
